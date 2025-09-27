@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ action }} Note - Notes App{% endblock %}
+{% block content %}
+<h2>{{ action }} Note</h2>
+<form method="post">
+    <label>Title</label><br>
+    <input type="text" name="title" value="{{ note['title'] if note else '' }}"><br>
+    <label>Content</label><br>
+    <textarea name="content" rows="6">{{ note['content'] if note else '' }}</textarea><br>
+    <button type="submit">{{ action }}</button>
+</form>
+{% endblock %}

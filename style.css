@@ -1,0 +1,12 @@
+body{font-family: Arial, sans-serif;background:#f7f7f7;margin:0;padding:0}
+nav{background:#222;color:#fff;padding:10px}
+nav a{color:#fff;margin-right:10px;text-decoration:none}
+nav .user{margin-left:10px;color:#ddd}
+.container{padding:20px;max-width:800px;margin:20px auto;background:#fff;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+.center{text-align:center}
+input[type=text],input[type=password],textarea{width:100%;padding:8px;margin:6px 0;border:1px solid #ccc;border-radius:4px}
+button{padding:8px 12px;border:none;border-radius:4px;cursor:pointer;background:#007bff;color:#fff}
+ul.notes{list-style:none;padding:0}
+ul.notes li{border-bottom:1px solid #eee;padding:10px 0}
+.actions a{margin-right:8px}
+.flashes{list-style:none;padding:0;color:#b00}
